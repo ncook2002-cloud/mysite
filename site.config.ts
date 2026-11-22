@@ -18,6 +18,7 @@ export const siteConfig = {
   nav: [
     { label: "소개", href: "#about" },
     { label: "기능", href: "#features" },
+    { label: "요리 사진", href: "#gallery" },
     { label: "연락처", href: "#contact" },
   ],
 
@@ -46,6 +47,20 @@ export const siteConfig = {
     eyebrow: "Features",
     title: "기능",
     description: "관리자 페이지에서 카드를 추가·수정·삭제할 수 있는 영역입니다.",
+  },
+
+  /* 요리 사진(갤러리) 섹션 — 사진 파일은 public/images/gallery 폴더에 있습니다 */
+  gallery: {
+    eyebrow: "Gallery",
+    title: "요리 사진",
+    description: "간장게장·양념게장과 계란찜 한 상입니다.",
+    photos: [
+      { src: "/images/gallery/ganjang-gejang-1.jpg", alt: "간장게장 한 접시" },
+      { src: "/images/gallery/yangnyeom-gejang.jpg", alt: "양념게장" },
+      { src: "/images/gallery/gyeran-jjim.jpg", alt: "뚝배기 계란찜" },
+      { src: "/images/gallery/ganjang-gejang-top.jpg", alt: "위에서 본 간장게장" },
+      { src: "/images/gallery/ganjang-gejang-2.jpg", alt: "간장게장과 새우장" },
+    ],
   },
 
   /* 연락처 섹션 */
