@@ -53,13 +53,17 @@ export const siteConfig = {
   gallery: {
     eyebrow: "Gallery",
     title: "요리 사진",
-    description: "간장게장·양념게장과 계란찜 한 상입니다.",
+    description: "외식과 현장에서 만난 요리를 조리교육자의 눈으로 기록합니다.",
     photos: [
       { src: "/images/gallery/ganjang-gejang-1.jpg", alt: "간장게장 한 접시" },
       { src: "/images/gallery/yangnyeom-gejang.jpg", alt: "양념게장" },
       { src: "/images/gallery/gyeran-jjim.jpg", alt: "뚝배기 계란찜" },
       { src: "/images/gallery/ganjang-gejang-top.jpg", alt: "위에서 본 간장게장" },
       { src: "/images/gallery/ganjang-gejang-2.jpg", alt: "간장게장과 새우장" },
+      { src: "/images/gallery/namul-sotbap.jpg", alt: "나물솥밥" },
+      { src: "/images/gallery/sushi-uni.jpg", alt: "성게알 군함말이" },
+      { src: "/images/gallery/sushi-set.jpg", alt: "초밥 정식 한 판" },
+      { src: "/images/gallery/heukyeomso-tang.jpg", alt: "흑염소탕" },
     ],
   },
 
